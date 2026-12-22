@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:54:53Z",
+ "updated": "2026-12-22T19:28:32Z",
  "jackpots": [
   {
    "lottery": "AT",
@@ -7,7 +7,7 @@
    "amount": 1200000,
    "currency": "EUR",
    "kind": "guaranteed",
-   "fetched": "2026-12-21T10:54:53Z"
+   "fetched": "2026-12-22T19:28:32Z"
   },
   {
    "lottery": "CH",
@@ -15,7 +15,7 @@
    "amount": 7300000,
    "currency": "CHF",
    "kind": "jackpot",
-   "fetched": "2026-12-21T10:54:53Z"
+   "fetched": "2026-12-22T19:28:32Z"
   },
   {
    "lottery": "DE",
@@ -23,15 +23,15 @@
    "amount": 5000000,
    "currency": "EUR",
    "kind": "jackpot",
-   "fetched": "2026-12-21T10:54:53Z"
+   "fetched": "2026-12-22T19:28:32Z"
   },
   {
    "lottery": "EJ",
    "country": "DE",
-   "amount": 56000000,
+   "amount": 68000000,
    "currency": "EUR",
    "kind": "jackpot",
-   "fetched": "2026-12-21T10:54:53Z"
+   "fetched": "2026-12-22T19:28:32Z"
   },
   {
    "lottery": "EM",
@@ -47,7 +47,7 @@
    "amount": 35000000,
    "currency": "CHF",
    "kind": "jackpot",
-   "fetched": "2026-12-21T10:54:53Z"
+   "fetched": "2026-12-22T19:28:32Z"
   }
  ]
 }
